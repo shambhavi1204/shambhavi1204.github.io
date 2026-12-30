@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shambhavi Sinha</title>
+<meta name="description" content="Shambhavi Sinha is a master's student in Statistics and Computer Science at Purdue University and a research assistant in the QCASE Lab. Previously at Oracle and Intel Labs.">
+<meta property="og:title" content="Shambhavi Sinha">
+<meta property="og:description" content="Master's student at Purdue University. Previously at Oracle and Intel Labs.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/portrait.jpg">
+<script>
+  // Apply a saved theme before first paint; otherwise the system setting is used.
+  try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a href="#experience">Experience</a>
+    <a href="#papers">Papers</a>
+    <a href="#background">Background</a>
+    <a href="#contact">Contact</a>
+    <button type="button" id="theme" hidden>Dark</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="top">
+    <div>
+      <h1>Shambhavi Sinha</h1>
+      <p class="bio">I'm a master's student in Statistics and Computer Science at Purdue University and a graduate research assistant in the QCASE Lab, where I work on LLM-driven software assurance for firmware.</p>
+      <p class="links">
+        <a href="mailto:sinha242@purdue.edu">sinha242@purdue.edu</a>
+        <a href="https://scholar.google.com/citations?user=b6Bm1oQAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/shambhavi-sinha-a7502a20a/">LinkedIn</a>
+        <a href="https://github.com/shambhavi1204">GitHub</a>
+      </p>
+    </div>
+    <img src="assets/portrait.jpg" width="400" height="400" alt="Portrait of Shambhavi Sinha">
+  </div>
+
+  <section id="about">
+    <h2>About me</h2>
+    <div class="prose">
+      <p>At Purdue, I study how large language models can trace firmware bugs to their root cause and help prioritize vulnerabilities. I am also developing an EEG model for seizure detection and prediction.</p>
+      <p>Before graduate school, I spent almost two years at Oracle as a software engineer, building a real-time multi-agent platform for live video analytics and prototyping root cause analysis for AI agents. At Intel Labs, I worked on optimizing AI models together with the hardware they run on, and co-authored QCQA, a method that reduces the memory large language models need.</p>
+      <p>I studied electronics and communication engineering at Manipal Institute of Technology, with a minor in computational mathematics. My research there began with lane recognition for ground vehicles and moved into medical imaging, including stroke lesion segmentation and skin cancer detection.</p>
+      <p>Outside of work, I enjoy reading about psychology. One of my favorite books is <cite>Incognito</cite> by David Eagleman.</p>
+    </div>
+  </section>
+
+  <section id="collaborate">
+    <h2>Open to collaborating</h2>
+    <ul class="topics">
+      <li><h3>Graph-based biomedical AI</h3><p>Multimodal diagnosis and prognosis: graph models that bring together medical imaging, EEG, gene expression and clinical data to detect disease and predict how it will progress.</p></li>
+      <li><h3>Hardware-aware AI and KV&#8209;cache</h3><p>Making large language models cheaper to run: KV-cache reduction, grouped-query attention, and designing models together with the hardware they run on.</p></li>
+      <li><h3>AI for software engineering</h3><p>Finding software vulnerabilities, triaging bugs, and root cause analysis (RCA) with LLMs and static analysis, from firmware to AI agents on Kubernetes.</p></li>
+    </ul>
+    <p class="cta">If you work on something related, write to me at <a href="mailto:sinha242@purdue.edu">sinha242@purdue.edu</a>.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <article class="row">
+      <div>
+        <h3>QCASE Lab, Purdue University</h3>
+        <p>Graduate Research Assistant</p>
+        <p class="meta">Nov 2026 – Present<br>PI: Prof. Armin Moin<br>Center of Applied and Creative Computing</p>
+      </div>
+      <ul>
+        <li>Conducting research on <strong>LLM-driven software assurance</strong> for TianoCore EDK II firmware, focusing on root cause analysis, bug localization and vulnerability triage from issue reports and source code.</li>
+        <li>Investigating <strong>AI-assisted bug triage</strong>, structured bug reporting, severity and component criticality scoring, and CodeQL-based static analysis to improve firmware vulnerability detection and remediation.</li>
+      </ul>
+    </article>
+    <article class="row">
+      <div>
+        <h3>Oracle</h3>
+        <p>Software Engineer, AI Systems</p>
+        <p class="meta">Sep 2024 – Jul 2026<br>Enterprise Communication Platform Real Time (ECPRT)</p>
+      </div>
+      <ul>
+        <li>Co-developed a <strong>real-time multi-agent AI platform</strong> for live video analytics, orchestrating vision and speech inference jobs on Kubernetes with NATS pub/sub, Valkey-backed shared state and inter-agent task coordination.</li>
+        <li>Built <strong>dynamic agent lifecycle controls</strong> to start, stop and reconfigure live inference tasks without service interruption, integrating biometric identity APIs for persistent cross-frame person tracking.</li>
+        <li>Prototyped a <strong>secure multi-path root cause analysis system</strong> for Kubernetes AI agents, ranking parallel hypotheses from sanitized cluster logs, events and metrics, with a <strong>22% higher pass rate</strong> than sequential diagnosis.</li>
+      </ul>
+    </article>
+    <article class="row">
+      <div>
+        <h3>Intel Labs</h3>
+        <p>AI Architecture Research Intern</p>
+        <p class="meta">Dec 2023 – Jul 2024<br>Processor Architecture Research Lab (PARL)</p>
+      </div>
+      <ul>
+        <li>Co-developed a <strong>framework that jointly optimizes AI models and chip hardware</strong> for compute-in-memory architectures, finding the best accuracy-speed trade-offs across design options.</li>
+        <li>Built <strong>ML predictors</strong> of model accuracy and latency that replaced costly training and simulation to rank thousands of designs (Kendall τ&nbsp;&gt;&nbsp;0.96, Pearson r&nbsp;≈&nbsp;0.99).</li>
+        <li>Co-authored <strong>QCQA</strong>, a method to make LLMs more memory-efficient, delivering <strong>20% higher accuracy</strong> than grouped-query attention (GQA) at a similar KV-cache size, or a <strong>40% smaller KV-cache</strong> at similar accuracy.</li>
+      </ul>
+    </article>
+    <article class="row">
+      <div>
+        <h3>Daimler Truck Asia (DICV)</h3>
+        <p>Data Engineering Intern</p>
+        <p class="meta">Dec 2022 – Jan 2023<br>Product Engineering</p>
+      </div>
+      <ul>
+        <li>Analyzed <strong>15M+ connected-vehicle telemetry time series</strong> across 23 model variants in PySpark on Azure, correlating field and test-bench data to build customer usage profiles.</li>
+        <li>Trained <strong>gradient-boosted regression models</strong> to predict real-world vehicle performance, improving accuracy by <strong>about 15%</strong> over test-bench estimates and informing product design changes.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="papers">
+    <h2>Papers and patents</h2>
+    <article class="row pub">
+      <p class="meta">IEEE EMBC 2027<br>In preparation</p>
+      <div>
+        <h3>EEG model for seizure detection and prediction</h3>
+        <details>
+          <summary aria-label="More about the EEG seizure model">More about this paper</summary>
+          <dl>
+            <dt>Problem</dt><dd>Detecting seizures from EEG and showing how they spread.</dd>
+            <dt>Approach</dt><dd>Hawkes processes, graph neural networks and Mamba.</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+    <article class="row pub">
+      <p class="meta">Patent, filed Dec 2026</p>
+      <div>
+        <h3>System and Method for Population-Level Health Risk Surveillance and Screening Prioritisation from Consent-Linked, Medication-Unmasked Health Records</h3>
+        <p><a href="https://zovio.health/">Product website</a></p>
+        <details>
+          <summary aria-label="More about the health app">More about the product</summary>
+          <dl>
+            <dt>Problem</dt><dd>A family's reports, medicines and reminders are scattered, so important health changes are easy to miss.</dd>
+            <dt>Product</dt><dd>An app that brings them into one place, explains reports in simple words, and lets people care for relatives remotely.</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+    <article class="row pub">
+      <p class="meta">Springer LNNS, 2025</p>
+      <div>
+        <h3><a href="https://doi.org/10.1007/978-981-96-3355-5_30">Multiscale-FocusNet: A Novel Deep Learning Approach for Skin Cancer Detection Using Dermoscopic Images</a></h3>
+        <p><strong>Sinha, S.</strong>, Bhatt, M., Areeckal, A.S.</p>
+        <details>
+          <summary aria-label="More about Multiscale-FocusNet">More about this paper</summary>
+          <dl>
+            <dt>Problem</dt><dd>Biopsy is the usual way to confirm melanoma. Reliable detection from dermoscopic images could support earlier diagnosis and reduce unnecessary procedures.</dd>
+            <dt>Approach</dt><dd>A lightweight classifier for benign and malignant tumors, built on a modified MobileNet-V2 with a new dual attention design. Preprocessing and color consistency steps reduce differences between images.</dd>
+            <dt>Data</dt><dd>The public ISIC Challenge dataset of dermoscopic images.</dd>
+            <dt>Result</dt><dd>98.85% accuracy, 99.28% precision, 98.21% recall and 98.74% F1-score, ahead of the transfer learning models it was compared with.</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+    <article class="row pub">
+      <p class="meta">IEEE Access, 2024</p>
+      <div>
+        <h3><a href="https://doi.org/10.1109/ACCESS.2024.3422025">EnigmaNet: A Novel Attention-Enhanced Segmentation Framework for Ischemic Stroke Lesion Detection in Brain MRI</a></h3>
+        <p><strong>Sinha, S.</strong>, Bhatt, M., Anand, A., Areeckal, A.S., Aparna, V.</p>
+        <details>
+          <summary aria-label="More about EnigmaNet">More about this paper</summary>
+          <dl>
+            <dt>Problem</dt><dd>Treating ischemic stroke depends on knowing exactly where the damaged tissue is. Lesions vary widely in size, shape and location, which makes them hard to outline.</dd>
+            <dt>Approach</dt><dd>An encoder-decoder segmentation network with new Genesis-k blocks and dual attention on both sides, trained with a modified weighted Focal-Tversky-Dice loss.</dd>
+            <dt>Data</dt><dd>FLAIR and DWI brain MRI from the public ISLES 2015 dataset.</dd>
+            <dt>Result</dt><dd>Dice score of 0.8965 on FLAIR and 0.8423 on DWI images. Dice improved by about 10% over Attention U-Net, 32% over U-Net-sharp and 41% over FCN-8.</dd>
+            <dt>Finding</dt><dd>It picked up fine lesions across several vascular territories of the brain.</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+    <article class="row pub">
+      <p class="meta">arXiv, 2024<br>US patent filed</p>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2406.10247">QCQA: Quality and Capacity-Aware Grouped Query Attention</a></h3>
+        <p>Joshi, V., Laddha, P., <strong>Sinha, S.</strong>, Omer, O.J., Subramoney, S.</p>
+        <p><a href="https://github.com/shambhavi1204/QCQA">Code on GitHub</a></p>
+        <details>
+          <summary aria-label="More about QCQA">More about this paper</summary>
+          <dl>
+            <dt>Problem</dt><dd>The KV-cache can grow larger than the model itself as inputs get longer. Grouped-query attention (GQA) shrinks it by sharing keys and values between query heads, but loses accuracy because the groups ignore quality.</dd>
+            <dt>Approach</dt><dd>An evolutionary algorithm (NSGA-II) searches for the best groups of query heads, within and across layers, and allows groups of different sizes.</dd>
+            <dt>Key idea</dt><dd>A simple measure called weight-sharing error stands in for full accuracy tests, so candidates can be scored on a CPU instead of running the model on GPUs.</dd>
+            <dt>Result</dt><dd>On Llama2 7B at a similar cache size, 20% higher accuracy than GQA without fine-tuning and 10.55% higher after fine-tuning. It needs 40% less cache to reach similar accuracy.</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+    <article class="row pub">
+      <p class="meta">Springer LNEE, 2023</p>
+      <div>
+        <h3><a href="https://doi.org/10.1007/978-981-99-4634-1_39">Real-Time Lane Recognition in Dynamic Environment for Intelligent Ground Vehicles</a></h3>
+        <p><strong>Sinha, S.</strong>, Modi, P., Jha, A.</p>
+        <details>
+          <summary aria-label="More about the lane recognition paper">More about this paper</summary>
+          <dl>
+            <dt>Problem</dt><dd>Guiding an unmanned ground vehicle along white lanes painted on grass, with obstacles and changing light that defeat simple rule-based methods.</dd>
+            <dt>Approach</dt><dd>Two OpenCV algorithms set the baseline. Two deep learning models then address their weak points: FusionNet, which combines U-Net and FCN-8, and a modified U-Net.</dd>
+            <dt>Data</dt><dd>Images from the Intelligent Ground Vehicle Competition (IGVC).</dd>
+            <dt>Result</dt><dd>98.76% accuracy with FusionNet and 98.68% with the modified U-Net, both robust to changes in lighting.</dd>
+            <dt>Award</dt><dd>Best Paper Presentation, RCAAI 2022.</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+  </section>
+
+  <section id="background">
+    <h2>Background</h2>
+    <article class="row">
+      <h3>Education</h3>
+      <ul>
+        <li><strong>Purdue University</strong>, West Lafayette, USA<br>Joint M.S. in Statistics and Computer Science<br><span class="meta">Aug 2026 – Present</span></li>
+        <li><strong>Manipal Institute of Technology</strong>, Manipal, India<br>B.Tech in Electronics and Communication Engineering, minor in Computational Mathematics<br><span class="meta">Jun 2020 – Jun 2024</span></li>
+      </ul>
+    </article>
+    <article class="row">
+      <h3>Awards</h3>
+      <ul>
+        <li><strong>Annual Equity Award, Oracle (2025).</strong> Awarded for my technical growth while building AI agents that analyze live video.</li>
+        <li><strong>SPOT Award for Development Excellence, Oracle (2025).</strong> Awarded for reducing the memory used by the computer vision pipeline in Oracle's real-time communication platform.</li>
+        <li><strong>Research Award, Intel Labs (2024).</strong> Awarded for my work on optimizing AI workloads and hardware together at the Processor Architecture Research Lab.</li>
+        <li><strong>MAHE Research Grant (2023).</strong> Our stroke lesion segmentation project, Neurolytics, was one of the top five selected for funding.</li>
+        <li><strong>2nd Place, Biotech Hackathon (2023).</strong> Built a prototype that detects and outlines lesions in MRI scans.</li>
+        <li><strong>Best Paper Presentation, RCAAI (2022).</strong> Presented our paper on real-time lane recognition for intelligent ground vehicles.</li>
+      </ul>
+    </article>
+    <article class="row">
+      <h3>Skills</h3>
+      <ul>
+        <li><strong>Languages and systems.</strong> Python, C++, Go, SQL, WebRTC, Docker, Kubernetes, Git, Linux, async programming</li>
+        <li><strong>AI and ML.</strong> Deep learning, graph neural networks, time-series modeling, multimodal learning, Hawkes processes, Mamba, LLMs</li>
+        <li><strong>Frameworks.</strong> PyTorch, TensorFlow, scikit-learn, Hugging Face, LangChain, OpenAI API, NumPy</li>
+        <li><strong>Coursework.</strong> Graph theory, probability and statistics, algorithms, linear algebra, signals and systems, DSP</li>
+      </ul>
+    </article>
+  </section>
+</main>
+
+<footer class="wrap" id="contact">
+  <h2>Contact</h2>
+  <p class="links">
+    <a href="mailto:sinha242@purdue.edu">sinha242@purdue.edu</a>
+    <a href="https://www.linkedin.com/in/shambhavi-sinha-a7502a20a/">LinkedIn</a>
+    <a href="https://scholar.google.com/citations?user=b6Bm1oQAAAAJ&amp;hl=en">Google Scholar</a>
+  </p>
+  <p class="meta">© 2026 Shambhavi Sinha, West Lafayette, Indiana</p>
+</footer>
+
+<script>
+  const root = document.documentElement, btn = document.getElementById("theme");
+  const system = matchMedia("(prefers-color-scheme: dark)");
+  const isDark = () => root.dataset.theme ? root.dataset.theme === "dark" : system.matches;
+  const label = () => { btn.textContent = isDark() ? "Light" : "Dark"; btn.setAttribute("aria-label", `Switch to ${btn.textContent.toLowerCase()} theme`); };
+  btn.hidden = false; label();
+  system.addEventListener("change", label);
+  btn.addEventListener("click", () => {
+    root.dataset.theme = isDark() ? "light" : "dark"; label();
+    try { localStorage.setItem("theme", root.dataset.theme); } catch {}
+  });
+
+  addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true));
+</script>
+</body>
+</html>
